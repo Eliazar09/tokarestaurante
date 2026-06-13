@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>献立 Cardápio | 燈火 — Tōka</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Jost:wght@300;400;600&family=Kaisei+Tokumin:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/menu.css">
+</head>
+<body>
+
+<!-- ═══ SIDEBAR ═══ -->
+<nav class="sidebar">
+    <div class="sidebar-header">
+        <img src="imagem/logo_toka.png" alt="Tōka" class="sidebar-logo-img">
+        <div class="sidebar-brand">
+            <span class="sidebar-brand-jp">燈火</span>
+            <span class="sidebar-brand-en">Tōka Restaurant</span>
+        </div>
+    </div>
+    <div class="nav-links">
+        <a href="index.html" class="nav-item">
+            <i class="ph ph-house"></i>
+            <span>Início</span>
+        </a>
+        <a href="menu.html" class="nav-item active">
+            <i class="ph ph-bowl-food"></i>
+            <span>献立 Cardápio</span>
+        </a>
+        <a href="reservas.html" class="nav-item">
+            <i class="ph ph-calendar-check"></i>
+            <span>予約 Reservas</span>
+        </a>
+    </div>
+    <div class="sidebar-footer">
+        <span class="sidebar-ember"></span>
+        <span class="sidebar-year">Est. 1978</span>
+    </div>
+</nav>
+
+<!-- ═══ MOBILE HEADER ═══ -->
+<header class="mobile-header">
+    <div class="mobile-logo">
+        <img src="imagem/logo_toka.png" alt="Tōka Logo">
+    </div>
+    <button class="menu-toggle"><i class="ph ph-list"></i></button>
+</header>
+
+<div class="mobile-menu">
+    <a href="index.html"     class="mobile-nav-item">Início</a>
+    <a href="menu.html"      class="mobile-nav-item">献立 Cardápio</a>
+    <a href="reservas.html"  class="mobile-nav-item">予約 Reservas</a>
+</div>
+
+<!-- ═══ CONTEÚDO ═══ -->
+<main class="menu-container">
+
+    <!-- Cabeçalho da página -->
+    <div class="menu-page-header">
+        <video class="menu-header-video" autoplay muted loop playsinline>
+            <source src="video/3297825-uhd_4096_2160_25fps.mp4" type="video/mp4">
+        </video>
+        <div class="menu-header-gradient"></div>
+        <div class="menu-header-content">
+            <span class="menu-header-tag">燈火 Tōka</span>
+            <h1 class="jp-title">献立</h1>
+            <span class="sub-title" style="color:rgba(245,240,232,0.55);">Cardápio da Estação</span>
+            <p class="menu-header-note">Todos os ingredientes são selecionados diariamente pelo Chef Kenji Tanaka.<br>Disponibilidade sujeita à sazonalidade.</p>
+        </div>
+    </div>
+
+    <!-- Info bar -->
+    <div class="menu-info-bar">
+        <div class="menu-info-item">
+            <i class="ph ph-leaf"></i>
+            <span>Ingredientes sazonais renovados diariamente</span>
+        </div>
+        <div class="menu-info-sep"></div>
+        <div class="menu-info-item">
+            <i class="ph ph-warning-circle"></i>
+            <span>Informe alergias ao solicitar</span>
+        </div>
+        <div class="menu-info-sep"></div>
+        <div class="menu-info-item">
+            <i class="ph ph-star"></i>
+            <span>Recomendado Guia Michelin</span>
+        </div>
+        <div class="menu-info-sep"></div>
+        <div class="menu-info-item">
+            <i class="ph ph-clock"></i>
+            <span>Ter – Dom · 18h às 23h</span>
+        </div>
+    </div>
+
+    <!-- Filtros de categoria -->
+    <div class="filter-bar">
+        <button class="filter-btn active" data-category="todos">Todos</button>
+        <button class="filter-btn" data-category="entradas">Entradas</button>
+        <button class="filter-btn" data-category="sushis">Sushis & Makis</button>
+        <button class="filter-btn" data-category="grelhados">Grelhados</button>
+        <button class="filter-btn" data-category="sobremesas">Sobremesas</button>
+        <button class="filter-btn" data-category="bebidas">Bebidas & Sake</button>
+    </div>
+
+    <!-- Grid — renderizado via menu.js -->
+    <div class="menu-grid"></div>
+
+    <!-- CTA de reserva ao final -->
+    <div class="menu-cta-bottom">
+        <span class="menu-cta-jp">席を予約する</span>
+        <h3 class="menu-cta-title">Pronto para a experiência completa?</h3>
+        <p class="menu-cta-sub">Reserve sua mesa e entregue-se ao Omakase do Chef Kenji.</p>
+        <a href="reservas.html" class="btn-red">Fazer Reserva <i class="ph ph-arrow-right"></i></a>
+    </div>
+
+</main>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/menu.js"></script>
+</body>
+</html>

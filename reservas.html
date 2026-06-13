@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>予約 Reservas | 燈火 — Tōka</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Jost:wght@300;400;600&family=Kaisei+Tokumin:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/reservas.css">
+</head>
+<body>
+
+<!-- ═══ SIDEBAR ═══ -->
+<nav class="sidebar">
+    <div class="sidebar-header">
+        <img src="imagem/logo_toka.png" alt="Tōka" class="sidebar-logo-img">
+        <div class="sidebar-brand">
+            <span class="sidebar-brand-jp">燈火</span>
+            <span class="sidebar-brand-en">Tōka Restaurant</span>
+        </div>
+    </div>
+    <div class="nav-links">
+        <a href="index.html" class="nav-item">
+            <i class="ph ph-house"></i>
+            <span>Início</span>
+        </a>
+        <a href="menu.html" class="nav-item">
+            <i class="ph ph-bowl-food"></i>
+            <span>献立 Cardápio</span>
+        </a>
+        <a href="reservas.html" class="nav-item active">
+            <i class="ph ph-calendar-check"></i>
+            <span>予約 Reservas</span>
+        </a>
+    </div>
+    <div class="sidebar-footer">
+        <span class="sidebar-ember"></span>
+        <span class="sidebar-year">Est. 1978</span>
+    </div>
+</nav>
+
+<!-- ═══ MOBILE HEADER ═══ -->
+<header class="mobile-header">
+    <div class="mobile-logo">
+        <img src="imagem/logo_toka.png" alt="Tōka Logo">
+    </div>
+    <button class="menu-toggle"><i class="ph ph-list"></i></button>
+</header>
+
+<div class="mobile-menu">
+    <a href="index.html"    class="mobile-nav-item">Início</a>
+    <a href="menu.html"     class="mobile-nav-item">献立 Cardápio</a>
+    <a href="reservas.html" class="mobile-nav-item">予約 Reservas</a>
+</div>
+
+<!-- ═══ SPLIT LAYOUT ═══ -->
+<main>
+<div class="reservas-layout">
+
+    <!-- ESQUERDA: Atmosfera + info -->
+    <div class="reservas-info">
+        <div class="reservas-info-bg">
+            <img src="imagem/pexels-eva-bronzini-5759903.jpg" alt="Ambiente Tōka">
+        </div>
+        <div class="reservas-info-overlay"></div>
+        <div class="reservas-info-content">
+
+            <!-- Marca -->
+            <div class="info-brand">
+                <span class="info-jp-mark">燈火</span>
+                <h2 class="art-title">Tōka</h2>
+                <span class="info-tagline">Uma experiência que transcende o sabor.</span>
+
+                <!-- Rating badge -->
+                <div class="info-rating">
+                    <div class="info-rating-stars">
+                        <i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i>
+                    </div>
+                    <span class="info-rating-text">4.9 · 2.400+ avaliações</span>
+                </div>
+
+                <!-- Quote -->
+                <div class="info-quote">
+                    <p>"Uma das experiências gastronômicas mais memoráveis de São Paulo."</p>
+                    <span>— Folha de São Paulo</span>
+                </div>
+            </div>
+
+            <!-- Detalhes -->
+            <div>
+                <div class="info-sep"></div>
+                <div class="info-details">
+                    <div class="info-detail">
+                        <i class="ph ph-clock"></i>
+                        <div>
+                            <span class="detail-label">Funcionamento</span>
+                            <span class="detail-value">Ter — Dom · 18h às 23h</span>
+                        </div>
+                    </div>
+                    <div class="info-detail">
+                        <i class="ph ph-map-pin"></i>
+                        <div>
+                            <span class="detail-label">Localização</span>
+                            <span class="detail-value">R. da Liberdade, 250 — SP</span>
+                        </div>
+                    </div>
+                    <div class="info-detail">
+                        <i class="ph ph-phone"></i>
+                        <div>
+                            <span class="detail-label">Contato direto</span>
+                            <span class="detail-value">(11) 3456-7890</span>
+                        </div>
+                    </div>
+                    <div class="info-detail">
+                        <i class="ph ph-car"></i>
+                        <div>
+                            <span class="detail-label">Estacionamento</span>
+                            <span class="detail-value">Valet disponível · R$ 35/3h</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Badges de reconhecimento -->
+                <div class="info-awards">
+                    <div class="info-award">
+                        <i class="ph ph-star"></i>
+                        <span>Guia Michelin<br>Recomendado</span>
+                    </div>
+                    <div class="info-award">
+                        <i class="ph ph-trophy"></i>
+                        <span>Melhor Rest. JP<br>Veja SP 2022</span>
+                    </div>
+                    <div class="info-award">
+                        <i class="ph ph-medal"></i>
+                        <span>Top 10 SP<br>TripAdvisor</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- DIREITA: Formulário em 3 etapas -->
+    <div class="reservas-form-panel">
+        <div class="reservas-form-inner">
+
+            <div class="form-header">
+                <h1 class="jp-title">席を予約する</h1>
+                <span class="sub-title">Reserve sua mesa</span>
+            </div>
+
+            <!-- Indicadores de etapa -->
+            <div class="form-steps">
+                <div class="step active" data-step="1">
+                    <div class="step-dot"><span class="step-dot-num">1</span></div>
+                    <span class="step-label">Seus Dados</span>
+                </div>
+                <div class="step-line" id="line-1"></div>
+                <div class="step" data-step="2">
+                    <div class="step-dot"><span class="step-dot-num">2</span></div>
+                    <span class="step-label">Sua Mesa</span>
+                </div>
+                <div class="step-line" id="line-2"></div>
+                <div class="step" data-step="3">
+                    <div class="step-dot"><span class="step-dot-num">3</span></div>
+                    <span class="step-label">Confirmar</span>
+                </div>
+            </div>
+
+            <form id="reserva-form" novalidate>
+
+                <!-- ETAPA 1 — Dados pessoais -->
+                <div class="form-step active" id="step-1">
+                    <div class="float-group">
+                        <input type="text" name="nome" id="f-nome" placeholder=" " autocomplete="name">
+                        <label for="f-nome">Nome Completo</label>
+                    </div>
+                    <div class="float-group">
+                        <input type="email" name="email" id="f-email" placeholder=" " autocomplete="email">
+                        <label for="f-email">E-mail</label>
+                    </div>
+                    <div class="float-group">
+                        <input type="tel" name="telefone" id="f-tel" placeholder=" " autocomplete="tel">
+                        <label for="f-tel">Telefone / WhatsApp</label>
+                    </div>
+                    <button type="button" class="btn-primary" id="btn-next-1">
+                        Próximo <i class="ph ph-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- ETAPA 2 — Data, horário, pessoas -->
+                <div class="form-step" id="step-2">
+                    <div class="float-group">
+                        <input type="date" name="data" id="f-data">
+                        <label class="label-static" for="f-data">Data da Reserva</label>
+                    </div>
+
+                    <span class="section-label">Horário</span>
+                    <div class="time-slots">
+                        <button type="button" class="time-slot" data-time="17:00">17:00</button>
+                        <button type="button" class="time-slot" data-time="18:00">18:00</button>
+                        <button type="button" class="time-slot" data-time="19:00">19:00</button>
+                        <button type="button" class="time-slot" data-time="20:00">20:00</button>
+                        <button type="button" class="time-slot" data-time="21:00">21:00</button>
+                        <button type="button" class="time-slot" data-time="22:00">22:00</button>
+                    </div>
+                    <input type="hidden" name="horario" id="f-horario">
+
+                    <span class="section-label">Número de Pessoas</span>
+                    <div class="guest-counter">
+                        <button type="button" class="counter-btn" id="btn-dec" aria-label="Diminuir">−</button>
+                        <div class="counter-display">
+                            <span id="guest-count">2</span>
+                            <span class="counter-label">pessoas</span>
+                        </div>
+                        <button type="button" class="counter-btn" id="btn-inc" aria-label="Aumentar">+</button>
+                    </div>
+                    <input type="hidden" name="pessoas" id="f-pessoas" value="2">
+
+                    <div class="step-btn-row">
+                        <button type="button" class="btn-back" id="btn-back-2">
+                            <i class="ph ph-arrow-left"></i> Voltar
+                        </button>
+                        <button type="button" class="btn-primary" id="btn-next-2" style="margin-top:0;flex:1;">
+                            Próximo <i class="ph ph-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- ETAPA 3 — Resumo + observações -->
+                <div class="form-step" id="step-3">
+                    <div class="reservation-summary">
+                        <div class="summary-item">
+                            <i class="ph ph-user"></i>
+                            <span id="s-nome">—</span>
+                        </div>
+                        <div class="summary-item">
+                            <i class="ph ph-calendar"></i>
+                            <span id="s-data">—</span>
+                        </div>
+                        <div class="summary-item">
+                            <i class="ph ph-clock"></i>
+                            <span id="s-horario">—</span>
+                        </div>
+                        <div class="summary-item">
+                            <i class="ph ph-users"></i>
+                            <span id="s-pessoas">—</span>
+                        </div>
+                    </div>
+                    <div class="float-group">
+                        <textarea name="observacoes" id="f-obs" placeholder=" "></textarea>
+                        <label for="f-obs">Pedidos especiais, alergias, ocasião...</label>
+                    </div>
+                    <div class="step-btn-row">
+                        <button type="button" class="btn-back" id="btn-back-3">
+                            <i class="ph ph-arrow-left"></i> Voltar
+                        </button>
+                        <button type="submit" class="btn-submit">Confirmar Reserva</button>
+                    </div>
+                </div>
+
+            </form>
+
+            <!-- Tela de sucesso -->
+            <div class="form-success" id="form-success" hidden>
+                <span class="success-icon">予</span>
+                <h3>Reserva Solicitada!</h3>
+                <p>Entraremos em contato<br>em até 24 horas para confirmar.</p>
+            </div>
+
+            <!-- Nota de política -->
+            <div class="form-policy">
+                <i class="ph ph-shield-check"></i>
+                <span>Cancelamento gratuito até 24h antes. Seus dados são protegidos e nunca compartilhados.</span>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<!-- ═══ FAQ ═══ -->
+<section class="section theme-black" id="faq">
+    <div class="container">
+        <div class="section-header centered">
+            <span class="section-tag">Dúvidas</span>
+            <h2 class="section-title gold">よくある質問</h2>
+            <p class="section-desc muted">Perguntas frequentes sobre reservas e nossa política.</p>
+        </div>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <div class="faq-q">
+                    <i class="ph ph-clock"></i>
+                    <h3>Com quanto tempo de antecedência devo reservar?</h3>
+                </div>
+                <p class="faq-a">Recomendamos reservar com pelo menos 48 horas de antecedência. Para fins de semana, sextas e sábados, o ideal é reservar com uma semana de antecedência. O Omakase exige reserva mínima de 72h.</p>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">
+                    <i class="ph ph-x-circle"></i>
+                    <h3>Qual é a política de cancelamento?</h3>
+                </div>
+                <p class="faq-a">Cancelamentos até 24 horas antes do horário reservado são totalmente gratuitos. Cancelamentos com menos de 24h estão sujeitos a uma taxa de 50% do valor médio por pessoa.</p>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">
+                    <i class="ph ph-baby"></i>
+                    <h3>O Tōka aceita crianças?</h3>
+                </div>
+                <p class="faq-a">Sim, crianças são bem-vindas. Temos um cardápio especial para crianças até 12 anos. Para bebês, não temos cadeirinhas disponíveis — sugerimos trazer a própria.</p>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">
+                    <i class="ph ph-wheelchair"></i>
+                    <h3>O restaurante tem acessibilidade?</h3>
+                </div>
+                <p class="faq-a">Sim. Nosso espaço é totalmente acessível, com rampa de acesso, banheiro adaptado e mesas com espaço para cadeira de rodas. Informe na reserva para garantirmos a melhor experiência.</p>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">
+                    <i class="ph ph-leaf"></i>
+                    <h3>Há opções vegetarianas e veganas?</h3>
+                </div>
+                <p class="faq-a">Sim. Temos pratos vegetarianos em todas as categorias do cardápio e opções veganas disponíveis sob consulta. O Chef Kenji também pode criar um Omakase 100% vegetariano para grupos.</p>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">
+                    <i class="ph ph-door"></i>
+                    <h3>Como funciona o espaço privativo?</h3>
+                </div>
+                <p class="faq-a">Nossa sala privativa acomoda até 12 pessoas com serviço exclusivo. Inclui decoração personalizada, cardápio fechado com o chef e sommelier dedicado. Entre em contato pelo telefone para detalhes.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ EXPERIÊNCIAS ESPECIAIS ═══ -->
+<section class="section theme-white" id="especiais">
+    <div class="container">
+        <div class="section-header centered dark">
+            <span class="section-tag">Exclusivo</span>
+            <h2 class="section-title dark">特別な体験</h2>
+            <p class="section-desc dark">Para além da reserva convencional — experiências que ficam para sempre.</p>
+        </div>
+        <div class="specials-grid">
+            <div class="special-card">
+                <div class="special-img">
+                    <img src="imagem/pexels-eva-bronzini-5759903.jpg" alt="Omakase">
+                </div>
+                <div class="special-content">
+                    <span class="special-tag">予約必須</span>
+                    <h3 class="special-title">Omakase Completo</h3>
+                    <p class="special-desc">12 etapas criadas no momento pelo Chef Kenji. Uma narrativa gastronômica única a cada noite.</p>
+                    <div class="special-meta">
+                        <span><i class="ph ph-users"></i> 2–8 pessoas</span>
+                        <span><i class="ph ph-currency-circle-dollar"></i> A partir de R$ 480/p</span>
+                    </div>
+                    <a href="reservas.html" class="link-cta dark">Reservar <i class="ph ph-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="special-card">
+                <div class="special-img">
+                    <img src="imagem/pexels-minan1398-941193.jpg" alt="Sake Pairing">
+                </div>
+                <div class="special-content">
+                    <span class="special-tag">日本酒</span>
+                    <h3 class="special-title">Sake Pairing Experience</h3>
+                    <p class="special-desc">Seis sakes artesanais japoneses harmonizados com pratos exclusivos pelo nosso sommelier.</p>
+                    <div class="special-meta">
+                        <span><i class="ph ph-users"></i> 2–12 pessoas</span>
+                        <span><i class="ph ph-currency-circle-dollar"></i> A partir de R$ 280/p</span>
+                    </div>
+                    <a href="reservas.html" class="link-cta dark">Reservar <i class="ph ph-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="special-card">
+                <div class="special-img">
+                    <img src="imagem/pexels-nadin-sh-78971847-35981914.jpg" alt="Evento Privado">
+                </div>
+                <div class="special-content">
+                    <span class="special-tag">個室</span>
+                    <h3 class="special-title">Evento Privado</h3>
+                    <p class="special-desc">Sala exclusiva para aniversários, pedidos, confraternizações ou jantares corporativos.</p>
+                    <div class="special-meta">
+                        <span><i class="ph ph-users"></i> Até 12 pessoas</span>
+                        <span><i class="ph ph-currency-circle-dollar"></i> Consulte valor</span>
+                    </div>
+                    <a href="tel:+551134567890" class="link-cta dark">Consultar <i class="ph ph-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<script src="assets/js/main.js"></script>
+<script>
+(function () {
+    'use strict';
+
+    var step       = 1;
+    var guests     = 2;
+    var pickedTime = null;
+
+    var steps     = document.querySelectorAll('.step');
+    var panels    = document.querySelectorAll('.form-step');
+    var countEl   = document.getElementById('guest-count');
+    var decBtn    = document.getElementById('btn-dec');
+    var incBtn    = document.getElementById('btn-inc');
+    var line1     = document.getElementById('line-1');
+    var line2     = document.getElementById('line-2');
+    var form      = document.getElementById('reserva-form');
+    var success   = document.getElementById('form-success');
+
+    function goTo(n) {
+        panels.forEach(function (p) { p.classList.remove('active'); });
+        document.getElementById('step-' + n).classList.add('active');
+
+        steps.forEach(function (s, i) {
+            s.classList.remove('active', 'done');
+            var num = s.querySelector('.step-dot-num');
+            if (i + 1 < n) {
+                s.classList.add('done');
+                num.textContent = '✓';
+            } else {
+                num.textContent = String(i + 1);
+                if (i + 1 === n) s.classList.add('active');
+            }
+        });
+
+        if (line1) line1.classList.toggle('done', n > 1);
+        if (line2) line2.classList.toggle('done', n > 2);
+        step = n;
+    }
+
+    document.getElementById('btn-next-1').addEventListener('click', function () {
+        var nome  = document.getElementById('f-nome');
+        var email = document.getElementById('f-email');
+        if (!nome.value.trim())  { nome.focus();  return; }
+        if (!email.value.trim()) { email.focus(); return; }
+        goTo(2);
+    });
+
+    document.getElementById('btn-next-2').addEventListener('click', function () {
+        var data = document.getElementById('f-data');
+        if (!data.value) { data.focus(); return; }
+        if (!pickedTime) {
+            var slots = document.querySelector('.time-slots');
+            slots.style.outline = '1px solid rgba(209,46,32,0.55)';
+            setTimeout(function () { slots.style.outline = ''; }, 1400);
+            return;
+        }
+        var d = new Date(data.value + 'T00:00:00');
+        var fmtDate = d.toLocaleDateString('pt-BR', { day: '2-digit', month: 'long', year: 'numeric' });
+        document.getElementById('s-nome').textContent    = document.getElementById('f-nome').value;
+        document.getElementById('s-data').textContent    = fmtDate;
+        document.getElementById('s-horario').textContent = pickedTime;
+        document.getElementById('s-pessoas').textContent = guests + ' pessoa' + (guests > 1 ? 's' : '');
+        goTo(3);
+    });
+
+    document.getElementById('btn-back-2').addEventListener('click', function () { goTo(1); });
+    document.getElementById('btn-back-3').addEventListener('click', function () { goTo(2); });
+
+    document.querySelectorAll('.time-slot').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            document.querySelectorAll('.time-slot').forEach(function (b) { b.classList.remove('selected'); });
+            btn.classList.add('selected');
+            pickedTime = btn.dataset.time;
+            document.getElementById('f-horario').value = pickedTime;
+            document.querySelector('.time-slots').style.outline = '';
+        });
+    });
+
+    function setGuests(n) {
+        guests = Math.max(1, Math.min(20, n));
+        countEl.textContent = guests;
+        document.getElementById('f-pessoas').value = guests;
+        decBtn.disabled = guests <= 1;
+        incBtn.disabled = guests >= 20;
+        countEl.classList.remove('bump');
+        void countEl.offsetWidth;
+        countEl.classList.add('bump');
+        setTimeout(function () { countEl.classList.remove('bump'); }, 220);
+    }
+
+    decBtn.addEventListener('click', function () { setGuests(guests - 1); });
+    incBtn.addEventListener('click', function () { setGuests(guests + 1); });
+    setGuests(2);
+
+    var today = new Date().toISOString().split('T')[0];
+    document.getElementById('f-data').min = today;
+
+    form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        form.hidden = true;
+        document.querySelector('.form-steps').hidden = true;
+        document.querySelector('.form-header').hidden = true;
+        document.querySelector('.form-policy').hidden = true;
+        success.hidden = false;
+    });
+
+})();
+</script>
+</body>
+</html>

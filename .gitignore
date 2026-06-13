@@ -1,0 +1,13 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos órfãos / não usados
+assets/css/auth.css
+assets/js/auth.js
+
+# Editor
+.vscode/
+*.swp
+*.swo

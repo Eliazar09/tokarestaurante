@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>燈火 — Tōka | A Arte das Chamas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Jost:wght@300;400;600&family=Kaisei+Tokumin:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ═══ SIDEBAR ═══ -->
+<nav class="sidebar">
+    <div class="sidebar-header">
+        <img src="imagem/logo_toka.png" alt="Tōka" class="sidebar-logo-img">
+        <div class="sidebar-brand">
+            <span class="sidebar-brand-jp">燈火</span>
+            <span class="sidebar-brand-en">Tōka Restaurant</span>
+        </div>
+    </div>
+    <div class="nav-links">
+        <a href="index.html" class="nav-item active">
+            <i class="ph ph-house"></i>
+            <span>Início</span>
+        </a>
+        <a href="menu.html" class="nav-item">
+            <i class="ph ph-bowl-food"></i>
+            <span>献立 Cardápio</span>
+        </a>
+        <a href="reservas.html" class="nav-item">
+            <i class="ph ph-calendar-check"></i>
+            <span>予約 Reservas</span>
+        </a>
+    </div>
+    <div class="sidebar-footer">
+        <span class="sidebar-ember"></span>
+        <span class="sidebar-year">Est. 1978</span>
+    </div>
+</nav>
+
+<!-- ═══ MOBILE HEADER ═══ -->
+<header class="mobile-header">
+    <div class="mobile-logo">
+        <img src="imagem/logo_toka.png" alt="Tōka Logo">
+    </div>
+    <button class="menu-toggle"><i class="ph ph-list"></i></button>
+</header>
+
+<div class="mobile-menu">
+    <a href="index.html" class="mobile-nav-item">Início</a>
+    <a href="menu.html" class="mobile-nav-item">献立 Cardápio</a>
+    <a href="reservas.html" class="mobile-nav-item">予約 Reservas</a>
+</div>
+
+<main>
+
+    <!-- ══════════════════════════════════
+         HERO
+    ══════════════════════════════════ -->
+    <section class="hero" id="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="video/3297825-uhd_4096_2160_25fps.mp4" type="video/mp4">
+        </video>
+        <div class="hero-vignette"></div>
+        <div class="hero-content">
+            <span class="hero-pre">燈火</span>
+            <h1 class="hero-title">A Arte<br>das Chamas</h1>
+            <p class="hero-sub">Cozinha japonesa elevada ao nível de experiência sensorial.<br>Desde 1978, no coração de São Paulo.</p>
+            <div class="hero-line"></div>
+            <div class="cta-group">
+                <a href="menu.html" class="btn-red">Conhecer o Cardápio</a>
+                <a href="reservas.html" class="btn-outline">Fazer Reserva</a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <i class="ph ph-caret-double-down"></i>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         NÚMEROS / STATS
+    ══════════════════════════════════ -->
+    <div class="stats-bar">
+        <div class="stat-item">
+            <span class="stat-num">45</span>
+            <span class="stat-label">Anos de Tradição</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <span class="stat-num">三</span>
+            <span class="stat-label">Gerações da Família Tanaka</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <span class="stat-num">★</span>
+            <span class="stat-label">Recomendado Guia Michelin</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <span class="stat-num">4.9</span>
+            <span class="stat-label">2.400+ avaliações</span>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════
+         SOBRE
+    ══════════════════════════════════ -->
+    <section class="section theme-white reveal" id="sobre">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="section-tag">Nossa História</span>
+                    <h2 class="section-title dark">我々の<br>歴史</h2>
+                    <p class="about-lead">No Tōka, a culinária japonesa deixa de ser alimento para se tornar expressão artística.</p>
+                    <p class="about-body">Desde as margens do Rio Kamogawa em Kyoto até o coração do bairro da Liberdade, a família Tanaka trouxe consigo o domínio ancestral do fogo — a 燈火 (Luz das Chamas) — que purifica o ingrediente e eleva o espírito.</p>
+                    <p class="about-body">Cada prato é concebido como uma obra efêmera: existe uma única vez, na temperatura certa, no momento exato, para a pessoa que merece.</p>
+                    <a href="reservas.html" class="link-cta dark">Viver a Experiência <i class="ph ph-arrow-right"></i></a>
+                </div>
+                <div class="about-visual">
+                    <div class="about-img-wrap">
+                        <img src="imagem/pexels-eva-bronzini-5759903.jpg" alt="Cozinha Tōka">
+                        <div class="about-img-accent"></div>
+                    </div>
+                    <div class="about-card-float">
+                        <span class="float-jp">料理</span>
+                        <span class="float-label">Arte Culinária</span>
+                        <span class="float-year">Est. 1978 · Liberdade, SP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         CHEF
+    ══════════════════════════════════ -->
+    <section class="section theme-black chef-section reveal" id="chef">
+        <div class="container">
+            <div class="chef-grid">
+                <div class="chef-visual">
+                    <div class="chef-img-wrap">
+                        <img src="imagem/pexels-minan1398-941193.jpg" alt="Chef Kenji Tanaka">
+                        <div class="chef-img-overlay"></div>
+                    </div>
+                    <div class="chef-badge">
+                        <span class="chef-badge-jp">料理長</span>
+                        <span class="chef-badge-en">Chef Executivo</span>
+                    </div>
+                </div>
+                <div class="chef-text">
+                    <span class="section-tag gold">O Mestre</span>
+                    <h2 class="section-title gold">Kenji<br>Tanaka</h2>
+                    <div class="chef-divider"></div>
+                    <p class="chef-bio">Nascido em Osaka em 1972, Kenji Tanaka aprendeu os segredos do fogo ao lado de seu pai, o lendário Ichiro Tanaka, em Kyoto. Aos 19 anos, estagiou no Kitcho — restaurante com três estrelas Michelin — e aos 24 trouxe essa herança para São Paulo.</p>
+                    <p class="chef-bio">Sua filosofia é simples: <em>"O ingrediente perfeito não precisa de disfarces. Precisa de respeito."</em></p>
+                    <div class="chef-credentials">
+                        <div class="credential">
+                            <i class="ph ph-medal"></i>
+                            <span>Kitcho · Kyoto · 1991–1995</span>
+                        </div>
+                        <div class="credential">
+                            <i class="ph ph-star"></i>
+                            <span>Indicado Guia Michelin · 2018, 2020, 2023</span>
+                        </div>
+                        <div class="credential">
+                            <i class="ph ph-trophy"></i>
+                            <span>Melhor Restaurante Japonês · Veja SP 2022</span>
+                        </div>
+                        <div class="credential">
+                            <i class="ph ph-book-open"></i>
+                            <span>Autor: "Fogo e Forma" · Editora Senac 2021</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         EXPERIÊNCIAS / PILARES
+    ══════════════════════════════════ -->
+    <section class="section theme-white reveal" id="experiencias">
+        <div class="container">
+            <div class="section-header centered dark">
+                <span class="section-tag">O que nos define</span>
+                <h2 class="section-title dark">体験</h2>
+                <p class="section-desc dark">Três rituais que transformam uma refeição em memória.</p>
+            </div>
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <i class="ph ph-crown-simple"></i>
+                    </div>
+                    <span class="pillar-jp">お任せ</span>
+                    <h3 class="pillar-title">Omakase</h3>
+                    <p class="pillar-desc">Entregue-se à criatividade do chef. Um menu de 12 etapas construído ao redor dos melhores ingredientes disponíveis no dia.</p>
+                    <span class="pillar-price">A partir de R$ 480/pessoa</span>
+                    <a href="reservas.html" class="pillar-link">Reservar <i class="ph ph-arrow-right"></i></a>
+                </div>
+                <div class="pillar-card pillar-featured">
+                    <div class="pillar-icon">
+                        <i class="ph ph-wine"></i>
+                    </div>
+                    <span class="pillar-jp">酒の会</span>
+                    <h3 class="pillar-title">Sake Pairing</h3>
+                    <p class="pillar-desc">Um sommelier especializado em nihonshu conduz uma jornada por seis sakes artesanais harmonizados com pratos exclusivos.</p>
+                    <span class="pillar-price">A partir de R$ 280/pessoa</span>
+                    <a href="reservas.html" class="pillar-link">Reservar <i class="ph ph-arrow-right"></i></a>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <i class="ph ph-door"></i>
+                    </div>
+                    <span class="pillar-jp">個室</span>
+                    <h3 class="pillar-title">Espaço Privativo</h3>
+                    <p class="pillar-desc">Sala separada para até 12 pessoas, com serviço exclusivo, cardápio personalizado e decoração especial para o evento.</p>
+                    <span class="pillar-price">Consulte disponibilidade</span>
+                    <a href="reservas.html" class="pillar-link">Consultar <i class="ph ph-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         MENU PREVIEW
+    ══════════════════════════════════ -->
+    <section class="section theme-red reveal" id="destaques">
+        <div class="container">
+            <div class="preview-header">
+                <div>
+                    <span class="section-tag white">Temporada</span>
+                    <h2 class="section-title white">おすすめ</h2>
+                    <p class="section-desc white">Obras-primas da estação, selecionadas pelo chef.</p>
+                </div>
+                <a href="menu.html" class="link-cta white">Cardápio Completo <i class="ph ph-arrow-right"></i></a>
+            </div>
+            <div class="preview-grid">
+                <div class="preview-card">
+                    <div class="preview-img-wrap">
+                        <img src="imagem/pexels-eva-bronzini-5759903.jpg" alt="Wagyu A5" loading="lazy">
+                    </div>
+                    <div class="preview-info">
+                        <div class="preview-tag">Grelhados</div>
+                        <h3 class="preview-title-jp">和牛料理</h3>
+                        <p class="preview-title-pt">Wagyu A5 ao Toque da Chama</p>
+                        <span class="preview-price">R$ 280</span>
+                    </div>
+                </div>
+                <div class="preview-card preview-card-tall">
+                    <div class="preview-img-wrap">
+                        <img src="imagem/pexels-minan1398-941193.jpg" alt="Nigiri Omakase" loading="lazy">
+                    </div>
+                    <div class="preview-info">
+                        <div class="preview-tag">Sushis</div>
+                        <h3 class="preview-title-jp">極上寿司</h3>
+                        <p class="preview-title-pt">Seleção Omakase Premium</p>
+                        <span class="preview-price">R$ 145</span>
+                    </div>
+                </div>
+                <div class="preview-card">
+                    <div class="preview-img-wrap">
+                        <img src="imagem/pexels-nadin-sh-78971847-35981914.jpg" alt="Wagashi" loading="lazy">
+                    </div>
+                    <div class="preview-info">
+                        <div class="preview-tag">Sobremesas</div>
+                        <h3 class="preview-title-jp">抹茶菓子</h3>
+                        <p class="preview-title-pt">Wagashi de Matcha Cerimonial</p>
+                        <span class="preview-price">R$ 48</span>
+                    </div>
+                </div>
+                <div class="preview-card">
+                    <div class="preview-img-wrap">
+                        <img src="imagem/pexels-horizon-content-2100060-3763816.jpg" alt="Edamame" loading="lazy">
+                    </div>
+                    <div class="preview-info">
+                        <div class="preview-tag">Entradas</div>
+                        <h3 class="preview-title-jp">枝豆</h3>
+                        <p class="preview-title-pt">Edamame Premium com Flor de Sal</p>
+                        <span class="preview-price">R$ 32</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         VÍDEO CINEMATIC
+    ══════════════════════════════════ -->
+    <section class="cinematic-section reveal" id="ambiente">
+        <video class="cinematic-video" autoplay muted loop playsinline>
+            <source src="video/8908527-hd_1080_1920_25fps.mp4" type="video/mp4">
+        </video>
+        <div class="cinematic-overlay"></div>
+        <div class="cinematic-content">
+            <span class="cinematic-label">Atmosfera</span>
+            <h2 class="cinematic-title">IMERSÃO</h2>
+            <p class="cinematic-sub">Sinta o calor. Viva a arte.</p>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         GALERIA
+    ══════════════════════════════════ -->
+    <section class="section theme-black reveal" id="galeria">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-tag">Galeria</span>
+                <h2 class="section-title gold">ギャラリー</h2>
+                <p class="section-desc muted">Uma antecipação visual do que espera por você.</p>
+            </div>
+        </div>
+        <div class="gallery-mosaic">
+            <div class="gal-item gal-wide">
+                <img src="imagem/pexels-eva-bronzini-5759903.jpg" alt="Gastronomia Tōka" loading="lazy">
+                <div class="gal-hover">
+                    <span>料理の芸術</span>
+                </div>
+            </div>
+            <div class="gal-item gal-tall">
+                <img src="imagem/pexels-minan1398-941193.jpg" alt="Sushi Premium" loading="lazy">
+                <div class="gal-hover">
+                    <span>職人の技</span>
+                </div>
+            </div>
+            <div class="gal-item">
+                <img src="imagem/pexels-horizon-content-2100060-3763816.jpg" alt="Ingredientes" loading="lazy">
+                <div class="gal-hover">
+                    <span>素材の美</span>
+                </div>
+            </div>
+            <div class="gal-item gal-wide">
+                <img src="imagem/pexels-nadin-sh-78971847-35981914.jpg" alt="Ambiente" loading="lazy">
+                <div class="gal-hover">
+                    <span>和の空間</span>
+                </div>
+            </div>
+            <div class="gal-item">
+                <img src="imagem/pexels-eva-bronzini-5759903.jpg" alt="Detalhe" loading="lazy">
+                <div class="gal-hover">
+                    <span>炎の美</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         DEPOIMENTOS
+    ══════════════════════════════════ -->
+    <section class="section theme-white reveal" id="depoimentos">
+        <div class="container">
+            <div class="section-header centered dark">
+                <span class="section-tag">Avaliações</span>
+                <h2 class="section-title dark">お客様の声</h2>
+                <p class="section-desc dark">O que nossos convidados dizem sobre a experiência Tōka.</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i>
+                    </div>
+                    <p class="review-text">"Uma experiência que transcende a culinária. O omakase do Chef Kenji é uma narrativa em 12 capítulos, cada prato mais surpreendente que o anterior. Voltarei sempre."</p>
+                    <div class="review-author">
+                        <span class="review-name">Beatriz Cavalcante</span>
+                        <span class="review-role">Crítica Gastronômica · Folha de SP</span>
+                    </div>
+                </div>
+                <div class="review-card review-card-accent">
+                    <div class="review-stars">
+                        <i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i>
+                    </div>
+                    <p class="review-text">"O Wagyu Ishiyaki é simplesmente o melhor prato que já comi em São Paulo. A atenção ao detalhe, o serviço, o ambiente — tudo impecável. O Tōka é em uma categoria própria."</p>
+                    <div class="review-author">
+                        <span class="review-name">Rafael Monteiro</span>
+                        <span class="review-role">Diretor de Arte · via Google</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i>
+                    </div>
+                    <p class="review-text">"Celebramos nosso aniversário no espaço privativo e foi mágico. A equipe tratou cada detalhe com cuidado e carinho que raramente se vê. Obrigada, Tōka."</p>
+                    <div class="review-author">
+                        <span class="review-name">Ana e Pedro Yamamoto</span>
+                        <span class="review-role">via Instagram</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reviews-summary">
+                <span class="reviews-score">4.9</span>
+                <div>
+                    <div class="reviews-stars-row">
+                        <i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i>
+                    </div>
+                    <span class="reviews-count">Baseado em 2.400+ avaliações no Google, TripAdvisor e The Fork</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         EVENTOS / EXPERIÊNCIAS ESPECIAIS
+    ══════════════════════════════════ -->
+    <section class="section theme-black reveal" id="eventos">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-tag">Agenda</span>
+                <h2 class="section-title gold">イベント</h2>
+                <p class="section-desc muted">Noites exclusivas e experiências únicas ao longo do mês.</p>
+            </div>
+            <div class="events-list">
+                <div class="event-item">
+                    <div class="event-date">
+                        <span class="event-day">20</span>
+                        <span class="event-month">JUN</span>
+                    </div>
+                    <div class="event-info">
+                        <span class="event-type">Noite Especial</span>
+                        <h3 class="event-title">Omakase Solstício de Inverno</h3>
+                        <p class="event-desc">14 etapas inspiradas nas tradições japonesas do solstício. Ingredientes sazonais raros e sake de edição limitada.</p>
+                        <div class="event-meta">
+                            <span><i class="ph ph-clock"></i> 19h30 — início único</span>
+                            <span><i class="ph ph-users"></i> Máximo 10 convidados</span>
+                            <span><i class="ph ph-currency-circle-dollar"></i> R$ 620/pessoa</span>
+                        </div>
+                    </div>
+                    <a href="reservas.html" class="event-btn">Reservar</a>
+                </div>
+                <div class="event-item">
+                    <div class="event-date">
+                        <span class="event-day">28</span>
+                        <span class="event-month">JUN</span>
+                    </div>
+                    <div class="event-info">
+                        <span class="event-type">Workshop</span>
+                        <h3 class="event-title">Arte do Nigiri — Aula com o Chef</h3>
+                        <p class="event-desc">Aprenda as técnicas centenárias de preparo do arroz e moldagem do nigiri diretamente com o Chef Kenji Tanaka.</p>
+                        <div class="event-meta">
+                            <span><i class="ph ph-clock"></i> 15h00 — 3 horas</span>
+                            <span><i class="ph ph-users"></i> Máximo 8 participantes</span>
+                            <span><i class="ph ph-currency-circle-dollar"></i> R$ 350/pessoa</span>
+                        </div>
+                    </div>
+                    <a href="reservas.html" class="event-btn">Reservar</a>
+                </div>
+                <div class="event-item">
+                    <div class="event-date">
+                        <span class="event-day">05</span>
+                        <span class="event-month">JUL</span>
+                    </div>
+                    <div class="event-info">
+                        <span class="event-type">Sake Pairing</span>
+                        <h3 class="event-title">Tanabata Sake Night</h3>
+                        <p class="event-desc">Celebre o festival das estrelas com sete sakes importados diretamente de Niigata, Kyoto e Nagano, harmonizados por nosso sommelier.</p>
+                        <div class="event-meta">
+                            <span><i class="ph ph-clock"></i> 20h00 — 3 horas</span>
+                            <span><i class="ph ph-users"></i> Máximo 20 convidados</span>
+                            <span><i class="ph ph-currency-circle-dollar"></i> R$ 290/pessoa</span>
+                        </div>
+                    </div>
+                    <a href="reservas.html" class="event-btn">Reservar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         INFORMAÇÕES PRÁTICAS
+    ══════════════════════════════════ -->
+    <section class="section theme-white reveal" id="informacoes">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-block">
+                    <div class="info-icon"><i class="ph ph-clock"></i></div>
+                    <h3 class="info-title dark">Funcionamento</h3>
+                    <div class="info-hours">
+                        <div class="hour-row">
+                            <span class="hour-day">Terça — Quinta</span>
+                            <span class="hour-time">18h00 — 22h30</span>
+                        </div>
+                        <div class="hour-row">
+                            <span class="hour-day">Sexta — Sábado</span>
+                            <span class="hour-time">18h00 — 23h30</span>
+                        </div>
+                        <div class="hour-row">
+                            <span class="hour-day">Domingo</span>
+                            <span class="hour-time">12h00 — 16h00</span>
+                        </div>
+                        <div class="hour-row closed">
+                            <span class="hour-day">Segunda-feira</span>
+                            <span class="hour-time">Fechado</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="info-block">
+                    <div class="info-icon"><i class="ph ph-map-pin"></i></div>
+                    <h3 class="info-title dark">Localização</h3>
+                    <p class="info-text dark">Rua da Liberdade, 250<br>Liberdade — São Paulo, SP<br>CEP 01503-001</p>
+                    <div class="info-transport">
+                        <div class="transport-item">
+                            <i class="ph ph-train-simple"></i>
+                            <span>Metrô Liberdade (Linha 1-Azul) — 4 min a pé</span>
+                        </div>
+                        <div class="transport-item">
+                            <i class="ph ph-car"></i>
+                            <span>Valet disponível · R$ 35 até 3h</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="info-block">
+                    <div class="info-icon"><i class="ph ph-chats"></i></div>
+                    <h3 class="info-title dark">Contato</h3>
+                    <div class="contact-list">
+                        <a href="tel:+551134567890" class="contact-item dark">
+                            <i class="ph ph-phone"></i>
+                            <span>(11) 3456-7890</span>
+                        </a>
+                        <a href="https://wa.me/5511934567890" class="contact-item dark">
+                            <i class="ph ph-whatsapp-logo"></i>
+                            <span>(11) 93456-7890</span>
+                        </a>
+                        <a href="mailto:reservas@toka.com.br" class="contact-item dark">
+                            <i class="ph ph-envelope"></i>
+                            <span>reservas@toka.com.br</span>
+                        </a>
+                    </div>
+                    <div class="social-row">
+                        <a href="#" class="social-btn dark" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                        <a href="#" class="social-btn dark" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                        <a href="#" class="social-btn dark" aria-label="TripAdvisor"><i class="ph ph-map-trifold"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         CTA BANNER
+    ══════════════════════════════════ -->
+    <section class="cta-banner reveal">
+        <div class="cta-banner-bg">
+            <img src="imagem/pexels-eva-bronzini-5759903.jpg" alt="">
+        </div>
+        <div class="cta-banner-overlay"></div>
+        <div class="cta-banner-content">
+            <span class="cta-banner-pre">席を予約する</span>
+            <h2 class="cta-banner-title">Reserve sua<br>mesa hoje</h2>
+            <p class="cta-banner-sub">Vagas limitadas. O Tōka não trabalha com listas de espera no dia.</p>
+            <a href="reservas.html" class="btn-gold">Fazer Reserva <i class="ph ph-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         FOOTER
+    ══════════════════════════════════ -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <img src="imagem/logo_toka.png" alt="Tōka" class="footer-logo">
+                        <h3 class="footer-name">燈火 Tōka</h3>
+                        <p class="footer-tagline">A Arte das Chamas</p>
+                        <p class="footer-desc">Cozinha japonesa elevada ao nível de experiência sensorial. Uma jornada pelos sabores, aromas e tradições do Japão — no coração de São Paulo.</p>
+                        <div class="social-row">
+                            <a href="#" class="social-btn" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                            <a href="#" class="social-btn" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                            <a href="#" class="social-btn" aria-label="TripAdvisor"><i class="ph ph-map-trifold"></i></a>
+                            <a href="#" class="social-btn" aria-label="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">Navegação</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Início</a></li>
+                            <li><a href="menu.html">献立 Cardápio</a></li>
+                            <li><a href="reservas.html">予約 Reservas</a></li>
+                            <li><a href="#chef">O Chef</a></li>
+                            <li><a href="#eventos">Eventos</a></li>
+                            <li><a href="#galeria">Galeria</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">Experiências</h4>
+                        <ul class="footer-links">
+                            <li><a href="reservas.html">Omakase (R$ 480+)</a></li>
+                            <li><a href="reservas.html">Sake Pairing (R$ 280+)</a></li>
+                            <li><a href="reservas.html">Espaço Privativo</a></li>
+                            <li><a href="reservas.html">Aniversários & Celebrações</a></li>
+                            <li><a href="reservas.html">Eventos Corporativos</a></li>
+                            <li><a href="reservas.html">Aulas com o Chef</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">Funcionamento</h4>
+                        <div class="footer-hours">
+                            <div class="footer-hour-row">
+                                <span>Ter — Qui</span>
+                                <span>18h — 22h30</span>
+                            </div>
+                            <div class="footer-hour-row">
+                                <span>Sex — Sáb</span>
+                                <span>18h — 23h30</span>
+                            </div>
+                            <div class="footer-hour-row">
+                                <span>Domingo</span>
+                                <span>12h — 16h</span>
+                            </div>
+                            <div class="footer-hour-row closed">
+                                <span>Segunda</span>
+                                <span>Fechado</span>
+                            </div>
+                        </div>
+                        <div class="footer-address">
+                            <i class="ph ph-map-pin"></i>
+                            <span>Rua da Liberdade, 250<br>Liberdade · SP · 01503-001</span>
+                        </div>
+                        <a href="tel:+551134567890" class="footer-phone">
+                            <i class="ph ph-phone"></i> (11) 3456-7890
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <span class="footer-copy">© 2024 Tōka Restaurant. Todos os direitos reservados.</span>
+                <span class="footer-kanji">燈火</span>
+                <span class="footer-copy">CNPJ 12.345.678/0001-99 · Est. 1978</span>
+            </div>
+        </div>
+    </footer>
+
+</main>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,391 @@
+/*
+  燈火 — Tōka · Cardápio
+  Layout editorial de luxo: cards verticais full-bleed
+*/
+
+/* =============================================
+   PAGE HEADER
+   ============================================= */
+
+.menu-container { padding-top: 0; }
+
+.menu-page-header {
+  position: relative;
+  height: 55vh;
+  min-height: 380px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+/* Giant kanji watermark */
+.menu-page-header::before {
+  content: '献';
+  position: absolute;
+  right: -0.03em;
+  top: 50%;
+  transform: translateY(-56%);
+  font-family: var(--font-jp);
+  font-size: clamp(11rem, 22vw, 24rem);
+  color: rgba(201,168,76,0.03);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.menu-header-video {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  opacity: 0.14;
+}
+
+.menu-header-gradient {
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 100%; height: 85%;
+  background: linear-gradient(to top, var(--bg-dark) 0%, transparent 100%);
+}
+
+.menu-header-content {
+  position: relative;
+  z-index: 1;
+  padding: 0 48px 52px;
+}
+
+.menu-header-content .jp-title {
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.menu-header-content .sub-title { font-size: 1.1rem; }
+
+/* =============================================
+   FILTER BAR
+   ============================================= */
+
+.filter-bar {
+  display: flex;
+  padding: 0 48px;
+  border-bottom: 1px solid rgba(201,168,76,0.08);
+  overflow-x: auto;
+  scrollbar-width: none;
+  /* Scroll indicator fade */
+  -webkit-mask-image: linear-gradient(to right, black 85%, transparent 100%);
+  mask-image: linear-gradient(to right, black 85%, transparent 100%);
+}
+
+.filter-bar::-webkit-scrollbar { display: none; }
+
+.filter-btn {
+  background: none;
+  color: rgba(245,240,232,0.28);
+  padding: 16px 18px;
+  border: none;
+  border-bottom: 1.5px solid transparent;
+  font-family: var(--font-ui);
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  margin-bottom: -1px; /* overlap the bar's border */
+  transition: color 0.2s, border-color 0.2s;
+}
+
+/* Japanese glyph prefix — same font, natural sizing */
+.filter-btn[data-category="todos"]::before      { content: '全 '; font-family: var(--font-jp); font-size: 13px; }
+.filter-btn[data-category="entradas"]::before   { content: '前 '; font-family: var(--font-jp); font-size: 13px; }
+.filter-btn[data-category="sushis"]::before     { content: '寿 '; font-family: var(--font-jp); font-size: 13px; }
+.filter-btn[data-category="grelhados"]::before  { content: '焼 '; font-family: var(--font-jp); font-size: 13px; }
+.filter-btn[data-category="sobremesas"]::before { content: '菓 '; font-family: var(--font-jp); font-size: 13px; }
+.filter-btn[data-category="bebidas"]::before    { content: '酒 '; font-family: var(--font-jp); font-size: 13px; }
+
+.filter-btn:hover { color: rgba(245,240,232,0.6); }
+
+.filter-btn.active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+
+/* =============================================
+   MENU GRID — 3 colunas, zero gap, bordas leves
+   ============================================= */
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* =============================================
+   CARD
+   ============================================= */
+
+.menu-card {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3/4;
+  cursor: pointer;
+  border-right: 1px solid rgba(201,168,76,0.06);
+  border-bottom: 1px solid rgba(201,168,76,0.06);
+  background: #040301;
+
+  /* Stagger state — JS adds .card-visible */
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+/* Left border only on first card of each row */
+.menu-card:nth-child(3n+1) {
+  border-left: 1px solid rgba(201,168,76,0.06);
+}
+
+.menu-card.card-visible {
+  animation: cardIn 0.55s var(--ease) forwards;
+}
+
+@keyframes cardIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Image ── */
+
+.menu-card-img-wrap {
+  position: absolute;
+  inset: 0;
+}
+
+.menu-image {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  filter: brightness(0.52) saturate(0.65);
+  transition: transform 0.75s var(--ease), filter 0.75s var(--ease);
+  will-change: transform;
+}
+
+.menu-card:hover .menu-image {
+  transform: scale(1.06);
+  filter: brightness(0.38) saturate(1.1);
+}
+
+/* ── Price tag (always visible, top-right) ── */
+
+.menu-card-price {
+  position: absolute;
+  top: 14px; right: 14px;
+  z-index: 3;
+  background: rgba(2,1,0,0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(201,168,76,0.22);
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+/* ── Tag ribbon (optional, top-left) ── */
+
+.menu-badge-ribbon {
+  position: absolute;
+  top: 14px; left: 0;
+  z-index: 3;
+  background: var(--lacquer-red);
+  color: #fff;
+  padding: 4px 14px 4px 10px;
+  font-size: 8px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: var(--font-ui);
+  /* Angled right edge */
+  clip-path: polygon(0 0, 100% 0, 90% 100%, 0 100%);
+}
+
+/* ── Info overlay (slides up on hover) ── */
+
+.menu-card-overlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  z-index: 2;
+  padding: 28px 24px 24px;
+  background: linear-gradient(
+    to top,
+    rgba(2,1,0,0.97) 28%,
+    rgba(2,1,0,0.72) 58%,
+    transparent 100%
+  );
+  transform: translateY(38%);
+  transition: transform 0.55s var(--ease);
+  will-change: transform;
+}
+
+.menu-card:hover .menu-card-overlay {
+  transform: translateY(0);
+}
+
+.menu-name-jp {
+  display: block;
+  font-family: var(--font-jp);
+  font-size: 1.45rem;
+  color: rgba(201,168,76,0.68);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.menu-name-pt {
+  display: block;
+  font-family: var(--font-sub);
+  font-style: italic;
+  font-size: 0.98rem;
+  color: var(--cream);
+  margin-bottom: 10px;
+}
+
+.menu-desc {
+  font-size: 11px;
+  line-height: 1.75;
+  color: rgba(245,240,232,0.48);
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.28s 0.1s, transform 0.28s 0.1s;
+}
+
+.menu-card:hover .menu-desc {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =============================================
+   HEADER TAG & NOTE
+   ============================================= */
+
+.menu-header-tag {
+  display: inline-block;
+  font-size: 9px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: rgba(201,168,76,0.45);
+  margin-bottom: 10px;
+}
+
+.menu-header-note {
+  font-family: var(--font-sub);
+  font-style: italic;
+  font-size: 0.85rem;
+  color: rgba(245,240,232,0.38);
+  line-height: 1.7;
+  margin-top: 14px;
+  max-width: 480px;
+}
+
+/* =============================================
+   INFO BAR
+   ============================================= */
+
+.menu-info-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: rgba(255,255,255,0.02);
+  border-bottom: 1px solid rgba(201,168,76,0.06);
+  padding: 14px 40px;
+  gap: 0;
+}
+
+.menu-info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 24px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: rgba(245,240,232,0.32);
+}
+
+.menu-info-item i {
+  color: var(--gold);
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.menu-info-sep {
+  width: 1px;
+  height: 22px;
+  background: rgba(201,168,76,0.08);
+  flex-shrink: 0;
+}
+
+/* =============================================
+   CTA BOTTOM
+   ============================================= */
+
+.menu-cta-bottom {
+  text-align: center;
+  padding: 6rem 24px;
+  background: var(--bg-panel);
+  border-top: 1px solid rgba(201,168,76,0.08);
+}
+
+.menu-cta-jp {
+  display: block;
+  font-family: var(--font-jp);
+  font-size: 1.4rem;
+  color: rgba(201,168,76,0.18);
+  letter-spacing: 8px;
+  margin-bottom: 1rem;
+}
+
+.menu-cta-title {
+  font-family: var(--font-art);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  letter-spacing: 4px;
+  color: var(--cream);
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.menu-cta-sub {
+  font-family: var(--font-sub);
+  font-style: italic;
+  font-size: 1rem;
+  color: rgba(245,240,232,0.45);
+  margin-bottom: 2.5rem;
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+
+@media (max-width: 1100px) {
+  .menu-grid { grid-template-columns: repeat(2, 1fr); }
+  .menu-card { aspect-ratio: 3/4; }
+
+  /* Reset 3n+1 left border */
+  .menu-card:nth-child(3n+1) { border-left: none; }
+  .menu-card:nth-child(2n+1) { border-left: 1px solid rgba(201,168,76,0.06); }
+}
+
+@media (max-width: 992px) {
+  .menu-header-content { padding: 0 24px 40px; }
+  .filter-bar { padding: 0 24px; }
+  .menu-info-bar { padding: 12px 20px; }
+  .menu-info-sep { display: none; }
+  .menu-info-item { padding: 6px 12px; font-size: 9px; }
+}
+
+@media (max-width: 640px) {
+  .menu-grid { grid-template-columns: 1fr; }
+  .menu-card { aspect-ratio: 4/5; }
+
+  .menu-card:nth-child(2n+1) { border-left: none; }
+  .menu-card { border-left: 1px solid rgba(201,168,76,0.06); }
+
+  .menu-page-header { height: 44vh; min-height: 300px; }
+  .filter-btn { padding: 13px 12px; font-size: 9px; letter-spacing: 2px; }
+  .filter-btn[data-category]::before { display: none; }
+}
